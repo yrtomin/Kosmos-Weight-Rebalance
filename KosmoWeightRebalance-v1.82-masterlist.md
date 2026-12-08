@@ -7,8 +7,8 @@ Every item whose weight differs from vanilla Project Zomboid (Build 42) in Kosmo
 | | Items |
 | :--- | ---: |
 | Items changed from vanilla | 3842 |
-| Heavier than vanilla | 14 |
-| Lighter than vanilla | 3828 |
+| Heavier than vanilla | 13 |
+| Lighter than vanilla | 3829 |
 | Sections | 48 |
 
 Change is shown as a percentage of the vanilla weight.
@@ -609,7 +609,7 @@ Change is shown as a percentage of the vanilla weight.
 | `Base.SwimTrunks_Yellow` | Swim Trunks | 0.1 | 0.08 | -20.0% |
 | `Base.SwimTrunks_Green` | Swim Trunks | 0.1 | 0.08 | -20.0% |
 | `Base.SwimTrunks_Red` | Swim Trunks | 0.1 | 0.08 | -20.0% |
-| `Base.WeddingDress` | Wedding Dress | 1.0 | 40 | +3900.0% |
+| `Base.WeddingDress` | Wedding Dress | 1.0 | 0.40 | -60.0% |
 | `Base.Dress_Long_Crafted_Denim` | Crafted Denim Long Dress | 1.0 | 0.36 | -64.0% |
 | `Base.Dress_Long_Crafted_DenimBlack` | Crafted Denim Long Dress | 1.0 | 0.36 | -64.0% |
 | `Base.Dress_Long_Crafted_DenimLight` | Crafted Denim Long Dress | 1.0 | 0.36 | -64.0% |
